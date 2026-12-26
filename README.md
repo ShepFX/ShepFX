@@ -21,6 +21,7 @@ I work in construction as a **Civil Engineer**. In my spare time, I build script
 
 | Project | What it does |
 |---|---|
+| **[Nearplug](https://nearplug.co.uk)** | UK EV chargers on one map, with live availability and prices. Free, with no account and no ads |
 | **[Shep's ASA Manager](https://github.com/ShepFX/Sheps-ASA-Manager)** | Run ARK: Survival Ascended servers on Windows or Linux from your browser |
 | **[BO1 to BO2 Porter](https://github.com/ShepFX/BO1-to-BO2-Porter)** | Tools for porting Black Ops 1 zombies maps and weapons to Black Ops II |
 | **[Jellyfin RPC](https://github.com/ShepFX/jellyfin-rpc)** | Discord status for Jellyfin Desktop, with no extra app to run |
